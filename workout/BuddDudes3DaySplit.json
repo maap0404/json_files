@@ -251,3 +251,7 @@
     ]
   }
 ]
+```[cite: 4]
+
+### Adding Exact Day 3 Timestamps
+If you want per-exercise jump links on **Day 3**, open the video description/chapters on YouTube for `qZ2iZ3qgn-Y`, copy each second mark (for example `620`), and paste them into **✏️ Edit Plan → Demo / Video URL** as `[https://www.youtube.com/watch?v=qZ2iZ3qgn-Y&t=620s](https://www.youtube.com/watch?v=qZ2iZ3qgn-Y&t=620s)`, then click **💾 Download .json** to re-upload to `workout/BuddDudes3DaySplit.json`[cite: 4].
