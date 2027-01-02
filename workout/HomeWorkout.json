@@ -1,0 +1,93 @@
+[
+  {
+    "tabName": "HOME WORKOUT",
+    "reStart": "",
+    "subDays": [
+      {
+        "title": "Build Strength and Burn Fat",
+        "exercises": [
+          {
+            "name": "Squats",
+            "tr": "1 x 60",
+            "sets": 1,
+            "reps": "60",
+            "weight": "bw",
+            "iconKey": "squat",
+            "url": "",
+            "supersetGroup": ""
+          },
+          {
+            "name": "Plank",
+            "tr": "1 x 1 min",
+            "sets": 1,
+            "reps": "1 min",
+            "weight": "bw",
+            "iconKey": "core",
+            "url": "",
+            "supersetGroup": ""
+          },
+          {
+            "name": "Tricep Dips",
+            "tr": "1 x 30",
+            "sets": 1,
+            "reps": "30",
+            "weight": "bw",
+            "iconKey": "press",
+            "url": "",
+            "supersetGroup": ""
+          },
+          {
+            "name": "High Knees",
+            "tr": "1 x 30",
+            "sets": 1,
+            "reps": "30",
+            "weight": "bw",
+            "iconKey": "default",
+            "url": "",
+            "supersetGroup": ""
+          },
+          {
+            "name": "Mountain Climber",
+            "tr": "1 x 1 min",
+            "sets": 1,
+            "reps": "1 min",
+            "weight": "bw",
+            "iconKey": "core",
+            "url": "",
+            "supersetGroup": ""
+          },
+          {
+            "name": "Crunches",
+            "tr": "1 x 50",
+            "sets": 1,
+            "reps": "50",
+            "weight": "bw",
+            "iconKey": "core",
+            "url": "",
+            "supersetGroup": ""
+          },
+          {
+            "name": "Push Ups",
+            "tr": "1 x 50",
+            "sets": 1,
+            "reps": "50",
+            "weight": "bw",
+            "iconKey": "press",
+            "url": "",
+            "supersetGroup": ""
+          },
+          {
+            "name": "Jumping Jacks",
+            "tr": "1 x 50",
+            "sets": 1,
+            "reps": "50",
+            "weight": "bw",
+            "iconKey": "default",
+            "url": "",
+            "supersetGroup": ""
+          }
+        ]
+      }
+    ]
+  }
+]
